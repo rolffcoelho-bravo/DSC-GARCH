@@ -1,0 +1,6 @@
+DOCS_private/
+data/
+*.aux
+*.log
+__pycache__/
+.env
